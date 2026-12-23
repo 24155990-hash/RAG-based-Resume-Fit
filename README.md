@@ -2,7 +2,7 @@
 
 A RAG-based resume and job compatibility analyzer that runs locally, with no paid APIs.
 
-**Live demo:** _not deployed yet_
+**Live demo:** https://rag-based-resume-fit.streamlit.app/
 
 ## Features
 - Explainable compatibility score, matching and not-demonstrated skills, evidence and suggestions
