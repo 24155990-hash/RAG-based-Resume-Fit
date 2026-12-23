@@ -1,0 +1,14 @@
+Junior Python / AI Engineer (Entry Level)
+Fictional company: Lumen Labs
+
+Requirements
+- Strong Python programming skills
+- Experience building machine learning projects with scikit-learn or PyTorch
+- Working knowledge of SQL and Git
+- Built a RAG application using LangChain and a vector database
+- Ability to package applications with Docker
+- Good communication and teamwork
+
+Preferred
+- Familiarity with AWS
+- Experience writing REST APIs with FastAPI
